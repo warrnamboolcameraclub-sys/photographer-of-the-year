@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b0d">
+  <meta name="description" content="Phillip Morris, recipient of the Warrnambool Camera Club John Culver Award: 2026 Photographer of the Year. An interactive photo book of his 2026 competition entries.">
+  <title>Phillip Morris | The John Culver Award | WCC 2026</title>
+  <link rel="icon" type="image/png" href="assets/wcc-logo.png">
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/entries.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.min.js"></script>
+  <script defer src="assets/book.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#book-stage">Skip to the photo book</a>
+  <main class="shell">
+    <header class="site-header">
+      <a class="back-to-club" href="../" aria-label="Back to Photographer of the Year index">← Photographer of the Year</a>
+      <div class="header-actions"><a class="club-site-link" href="https://warrnamboolcameraclub.zenfolio.com/">WCC Website ↗</a><button class="toc-toggle" id="toc-toggle" type="button" aria-controls="toc" aria-expanded="false">Contents</button></div>
+    </header>
+
+    <div class="introduction">
+      <h1>Phillip Morris <span>2026 Photographer of the Year</span></h1>
+      <p>Use the arrows, keyboard or swipe to turn the pages.</p>
+    </div>
+
+    <section class="reading-space" id="book-stage" aria-label="Interactive 2026 photo book">
+      <div id="book" class="book" aria-live="off"></div>
+      <div id="load-state" class="load-state" role="status">Preparing the book…</div>
+    </section>
+
+    <nav class="reader-controls" aria-label="Book navigation">
+      <button id="prev" type="button" aria-label="Previous page">← Previous</button>
+      <span id="counter" aria-live="polite">Cover</span>
+      <button id="next" type="button" aria-label="Next page">Next →</button>
+    </nav>
+
+    <section class="contents" id="toc" hidden aria-label="Contents">
+      <div class="toc-head"><h2>Contents</h2><button id="toc-close" type="button" aria-label="Close contents">×</button></div>
+      <div class="toc-list" id="toc-list"></div>
+    </section>
+
+    <footer class="site-footer">
+      <span>2026 · The John Culver 2026 Photographer of the Year Award · Warrnambool Camera Club</span>
+      <span class="footer-links"><a href="../">Photographer of the Year index</a> · <a href="https://warrnamboolcameraclub.zenfolio.com/">WCC website</a></span>
+    </footer>
+  </main>
+</body>
+</html>
